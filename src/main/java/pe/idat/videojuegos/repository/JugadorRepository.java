@@ -6,4 +6,5 @@ import pe.idat.videojuegos.entity.Jugador;
 
 @Repository
 public interface JugadorRepository extends JpaRepository<Jugador, Long> {
+    boolean existsByEmail(String email);
 }
